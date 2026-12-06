@@ -1,14 +1,33 @@
-# Flot Desktop · 浮岛
+# Flot Desktop
 
-Windows 原生悬停待办工具。待机显示小图标，鼠标停留时展开，移开后收起。支持事项分类、会议、项目标签、月日、可选时间、完成与撤回。不需要浏览器、账户或网络。
+Flot Desktop is a native Windows to-do widget that stays out of the way. It rests as a small icon at the top of the screen, expands into your task list on hover, and folds back when you move away. No browser, account, or internet connection is required.
 
-## 构建与使用
-- Windows 10/11 x64、.NET Framework 4.x；在项目目录运行 PowerShell 脚本 .\build.ps1。
-- 启动 out\Flot.exe。点击顶部可固定，点「+」录入，右键可退出。
-- 日期可写 12/8 或 12月8日，新建日期默认当年。
-- 待办只存在当前 Windows 用户的本地应用数据中，不随程序分发。
-- 传入 --verify 与空测试目录路径，可检查悬停、固定窗口、日期及保存。测试目录不要指向正式数据。
+## Features
 
-## 许可证
+- Hover to view your tasks, or click the expanded header to pin the list.
+- Organize tasks by category, including meetings, and add an optional project label.
+- Add an optional date and time. For a new task, `12/8` means December 8 of the current year.
+- Mark tasks complete and undo the most recent completion. The editor stays open when the pointer leaves.
+
+## Build and run
+
+**Requirements:** 64-bit Windows 10 or 11 with .NET Framework 4.x.
+
+From the repository directory, run this in PowerShell:
+
+```powershell
+.\build.ps1
+.\out\Flot.exe
+```
+
+Hover over the icon to open the list. Click **+** to add a task, click an existing task to edit it, or right-click the widget to exit.
+
+The current app interface is in Simplified Chinese. Tasks are stored locally for the current Windows user in `%LOCALAPPDATA%\FlotDesk\todos.json`; the file is not distributed with the app.
+
+## Run the self-test
+
+Pass `--verify` and the full path to an empty test folder. The app writes the test result to `verification.txt`. Use a separate folder from your real task data.
+
+## License
 
 [MIT](LICENSE) · Copyright © 2026 chenhq411
