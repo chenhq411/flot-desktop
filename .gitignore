@@ -1,0 +1,6 @@
+out/
+qa/
+*.user
+*.pdb
+*.sqlite*
+todos.json
